@@ -4,9 +4,13 @@ from sentence_transformers import SentenceTransformer
 
 from chunker import chunk_documents
 from loader import load_documents
+from functools import lru_cache
 
 
 MODEL_NAME = "all-MiniLM-L6-v2"
+@lru_cache(maxsize=1)
+def get_model():
+    return SentenceTransformer(MODEL_NAME)
 
 
 def retrieve_chunks(query, chunks, embeddings, top_k=5):
@@ -26,7 +30,7 @@ def retrieve_chunks(query, chunks, embeddings, top_k=5):
     if not chunks:
         return []
 
-    model = SentenceTransformer(MODEL_NAME)
+    model = get_model() 
 
     query_embedding = model.encode(
         query,
