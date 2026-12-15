@@ -2,13 +2,9 @@
 import sys
 from pathlib import Path
 
-import numpy as np
-import streamlit as st
-from dotenv import load_dotenv
-
 BASE_DIR = Path(__file__).resolve().parent
+SRC_DIR = BASE_DIR / "src"
 
-EMBEDDINGS_PATH = BASE_DIR / "data" / "embeddings.npy"
 sys.path.insert(0, str(SRC_DIR))
 
 # Load environment variables
