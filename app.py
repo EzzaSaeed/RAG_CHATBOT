@@ -6,14 +6,17 @@ import streamlit as st
 
 from pathlib import Path
 from dotenv import load_dotenv
+
 # Project paths
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 SRC_DIR = BASE_DIR / "src"
+DATA_DIR = BASE_DIR / "data"
 
 sys.path.insert(0, str(SRC_DIR))
 
-load_dotenv(BASE_DIR / ".env") 
+load_dotenv(BASE_DIR / ".env")
 
+EMBEDDINGS_PATH = DATA_DIR / "embeddings.npy"
 # Import existing RAG modules
 from loader import load_documents
 from chunker import chunk_documents
@@ -71,7 +74,7 @@ def load_knowledge_base():
     chunks = chunk_documents(documents)
 
     embeddings_path = BASE_DIR / "data" / "embeddings.npy"
-    embeddings = np.load(embeddings_path)
+    embeddings = np.load(EMBEDDINGS_PATH) 
 
     if len(chunks) != len(embeddings):
         raise ValueError(
