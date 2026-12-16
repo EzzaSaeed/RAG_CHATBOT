@@ -69,7 +69,6 @@ OPENAI_API_KEY=your_openrouter_api_key
 OPENAI_BASE_URL=https://openrouter.ai/api/v1
 LLM_MODEL=your_openrouter_model_id
 
-Never upload your API key to GitHub.
 
 ## Generate Embeddings
 
