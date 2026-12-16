@@ -112,6 +112,9 @@ See [examples.md](examples.md) for sample questions and expected results.
 5. The LLM generates an answer using retrieved context.
 6. The assistant provides source references and refuses unsupported questions.
 
+## live link
+https://ragchatbot-ojuub4oxkeqp8xmw5phvwx.streamlit.app/
+
 ## Author
 
 Ezza Saeed
