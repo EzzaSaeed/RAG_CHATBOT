@@ -214,23 +214,24 @@ if question:
 
         with st.spinner("Searching documents and generating answer..."):
 
-            try:
+          try:
+    retrieved = hybrid_retrieve(
+        question,
+        chunks,
+        embeddings,
+        bm25,
+        top_k=5
+    )
 
-             retrieved = hybrid_retrieve(
-    question,
-    chunks,
-    embeddings,
-    bm25,
-    top_k=5
-)
+    answer = generate_answer(
+        question,
+        retrieved
+    )
 
-answer = generate_answer(
-    question,
-    retrieved
-)
+    st.markdown(answer)
 
-                st.markdown(answer)
-
+except Exception as e:
+    st.error(f"An error occurred: {e}")
                 if retrieved:
 
                     with st.expander("📚 View Retrieved Sources"):
