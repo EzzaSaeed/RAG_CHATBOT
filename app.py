@@ -216,17 +216,18 @@ if question:
 
             try:
 
-               retrieved = hybrid_retrieve(
+             retrieved = hybrid_retrieve(
     question,
     chunks,
     embeddings,
     bm25,
     top_k=5
 )
-                answer = generate_answer(
-                    question,
-                    retrieved
-                )
+
+answer = generate_answer(
+    question,
+    retrieved
+)
 
                 st.markdown(answer)
 
