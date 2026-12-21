@@ -1,0 +1,128 @@
+
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is digital marketing?",
+      "expected_answer": "Digital marketing means promoting products, services, or brands through digital channels and online platforms.",
+      "relevant_chunk_ids": ["introduction.md_chunk_0"]
+    },
+    {
+      "id": 2,
+      "question": "Which channels are commonly used in digital marketing?",
+      "expected_answer": "Common channels include websites, search engines, social media, email, and online advertisements.",
+      "relevant_chunk_ids": ["introduction.md_chunk_0"]
+    },
+    {
+      "id": 3,
+      "question": "What is the difference between traditional and digital marketing?",
+      "expected_answer": "Traditional marketing uses offline channels such as newspapers, television, radio, and billboards. Digital marketing uses online platforms and allows more targeted and measurable campaigns.",
+      "relevant_chunk_ids": [
+        "traditional_vs_digital.md_chunk_0",
+        "traditional_vs_digital.md_chunk_1"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "What is Search Engine Optimization?",
+      "expected_answer": "SEO is the process of improving a website so that it appears more prominently in unpaid organic search engine results.",
+      "relevant_chunk_ids": ["seo.md_chunk_0"]
+    },
+    {
+      "id": 5,
+      "question": "What are the three main types of SEO?",
+      "expected_answer": "The three main types are on-page SEO, off-page SEO, and technical SEO.",
+      "relevant_chunk_ids": ["seo.md_chunk_1"]
+    },
+    {
+      "id": 6,
+      "question": "What are some examples of technical SEO?",
+      "expected_answer": "Examples include improving page loading speed, making websites mobile-friendly, creating XML sitemaps, fixing broken links, and using HTTPS.",
+      "relevant_chunk_ids": ["seo.md_chunk_2"]
+    },
+    {
+      "id": 7,
+      "question": "What is content marketing?",
+      "expected_answer": "Content marketing focuses on creating and sharing valuable, relevant, and consistent content to attract and engage a target audience.",
+      "relevant_chunk_ids": ["content_marketing.md_chunk_0"]
+    },
+    {
+      "id": 8,
+      "question": "What are the main steps in creating a content marketing strategy?",
+      "expected_answer": "Understand the audience, set marketing goals, choose suitable formats, create useful content, publish it on appropriate platforms, and measure performance.",
+      "relevant_chunk_ids": ["content_marketing.md_chunk_2"]
+    },
+    {
+      "id": 9,
+      "question": "What is social media marketing?",
+      "expected_answer": "Social media marketing uses platforms such as Facebook, Instagram, and other social networks to promote products, services, brands, and businesses.",
+      "relevant_chunk_ids": ["social_media.md_chunk_0"]
+    },
+    {
+      "id": 10,
+      "question": "What metrics are used to measure social media marketing performance?",
+      "expected_answer": "Common metrics include reach, impressions, engagement, and click-through rate.",
+      "relevant_chunk_ids": ["social_media.md_chunk_2"]
+    },
+    {
+      "id": 11,
+      "question": "What is digital marketing analytics?",
+      "expected_answer": "Digital marketing analytics is the process of collecting, measuring, and analyzing data from digital marketing activities.",
+      "relevant_chunk_ids": ["analytics.md_chunk_0"]
+    },
+    {
+      "id": 12,
+      "question": "Which tools are commonly used for digital marketing analytics?",
+      "expected_answer": "Common tools include Google Analytics, Google Search Console, social media analytics, and advertising dashboards.",
+      "relevant_chunk_ids": ["analytics.md_chunk_2"]
+    },
+    {
+      "id": 13,
+      "question": "What is email marketing?",
+      "expected_answer": "Email marketing uses email to communicate with customers and potential customers through newsletters, promotional messages, product updates, and useful information.",
+      "relevant_chunk_ids": ["email_marketing.md_chunk_0"]
+    },
+    {
+      "id": 14,
+      "question": "What metrics are used to measure email marketing performance?",
+      "expected_answer": "Email marketing metrics include click-through rate, conversion rate, unsubscribe rate, and bounce rate.",
+      "relevant_chunk_ids": ["email_marketing.md_chunk_2"]
+    },
+    {
+      "id": 15,
+      "question": "What is Pay-Per-Click advertising?",
+      "expected_answer": "PPC is an advertising model in which advertisers generally pay a fee when someone clicks their advertisement.",
+      "relevant_chunk_ids": ["ppc_advertising.md_chunk_0"]
+    },
+    {
+      "id": 16,
+      "question": "What are common metrics used in PPC advertising?",
+      "expected_answer": "Common PPC metrics include click-through rate, cost per acquisition, and conversions.",
+      "relevant_chunk_ids": ["ppc_advertising.md_chunk_2"]
+    },
+    {
+      "id": 17,
+      "question": "What is Search Engine Marketing?",
+      "expected_answer": "SEM is a digital marketing strategy that uses search engines to increase website visibility, commonly through paid search advertisements.",
+      "relevant_chunk_ids": ["sem.md_chunk_0"]
+    },
+    {
+      "id": 18,
+      "question": "What are keywords and ad auctions in SEM?",
+      "expected_answer": "Keywords are words or phrases users enter into search engines. An ad auction is the process used to determine which advertisements appear in search results.",
+      "relevant_chunk_ids": ["sem.md_chunk_1"]
+    },
+    {
+      "id": 19,
+      "question": "What is affiliate marketing?",
+      "expected_answer": "Affiliate marketing is a performance-based strategy in which an individual or business promotes another company's products or services and earns a commission for qualifying actions.",
+      "relevant_chunk_ids": ["affiliate_marketing.md_chunk_0"]
+    },
+    {
+      "id": 20,
+      "question": "What are the common affiliate marketing commission models?",
+      "expected_answer": "Common models include Pay Per Sale, Pay Per Lead, and Pay Per Click.",
+      "relevant_chunk_ids": ["affiliate_marketing.md_chunk_2"]
+    }
+  ]
+}
