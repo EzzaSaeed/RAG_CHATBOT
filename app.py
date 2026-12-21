@@ -20,7 +20,7 @@ EMBEDDINGS_PATH = DATA_DIR / "embeddings.npy"
 # Import existing RAG modules
 from loader import load_documents
 from chunker import chunk_documents
-from retriever import retrieve_chunks
+from hybrid_retriever import create_bm25_index, hybrid_retrieve
 from generator import generate_answer
 
 
@@ -73,8 +73,7 @@ def load_knowledge_base():
     documents = load_documents()
     chunks = chunk_documents(documents)
 
-    embeddings_path = BASE_DIR / "data" / "embeddings.npy"
-    embeddings = np.load(EMBEDDINGS_PATH) 
+    embeddings = np.load(EMBEDDINGS_PATH)
 
     if len(chunks) != len(embeddings):
         raise ValueError(
@@ -82,8 +81,10 @@ def load_knowledge_base():
             "Regenerate embeddings."
         )
 
-    return documents, chunks, embeddings
+    # Create BM25 keyword search index
+    bm25 = create_bm25_index(chunks)
 
+    return documents, chunks, embeddings, bm25
 
 # Sidebar
 with st.sidebar:
@@ -130,7 +131,7 @@ st.write("")
 # Load documents and embeddings
 try:
 
-    documents, chunks, embeddings = load_knowledge_base()
+    documents, chunks, embeddings, bm25 = load_knowledge_base()
 
 except Exception as error:
 
@@ -187,7 +188,7 @@ for message in st.session_state.messages:
 
                     st.caption(
                         f"Chunk ID: {source['chunk_id']} "
-                        f"| Similarity: {source['score']:.4f}"
+                        f"| RRF Score: {source['score']:.4f}"
                     )
 
                     st.write(source["text"])
@@ -215,13 +216,13 @@ if question:
 
             try:
 
-                retrieved = retrieve_chunks(
-                    question,
-                    chunks,
-                    embeddings,
-                    top_k=5
-                )
-
+               retrieved = hybrid_retrieve(
+    question,
+    chunks,
+    embeddings,
+    bm25,
+    top_k=5
+)
                 answer = generate_answer(
                     question,
                     retrieved
@@ -239,7 +240,7 @@ if question:
 
                             st.caption(
                                 f"Chunk ID: {source['chunk_id']} "
-                                f"| Similarity: {source['score']:.4f}"
+                                f"| RRF Score: {source['score']:.4f}"
                             )
 
                             st.write(source["text"])
