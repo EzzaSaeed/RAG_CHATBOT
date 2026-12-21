@@ -17,7 +17,8 @@ sys.path.insert(0, str(SRC_DIR))
 load_dotenv(BASE_DIR / ".env")
 
 EMBEDDINGS_PATH = DATA_DIR / "embeddings.npy"
-# Import existing RAG modules
+
+# Import RAG modules
 from loader import load_documents
 from chunker import chunk_documents
 from hybrid_retriever import create_bm25_index, hybrid_retrieve
@@ -86,6 +87,7 @@ def load_knowledge_base():
 
     return documents, chunks, embeddings, bm25
 
+
 # Sidebar
 with st.sidebar:
 
@@ -146,7 +148,6 @@ col1.metric("Documents", len(documents))
 col2.metric("Total Chunks", len(chunks))
 col3.metric("Retrieval Results", "Top 5")
 
-
 st.divider()
 
 
@@ -200,6 +201,7 @@ question = st.chat_input(
 )
 
 
+# Process user question
 if question:
 
     st.session_state.messages.append({
@@ -214,24 +216,26 @@ if question:
 
         with st.spinner("Searching documents and generating answer..."):
 
-          try:
-    retrieved = hybrid_retrieve(
-        question,
-        chunks,
-        embeddings,
-        bm25,
-        top_k=5
-    )
+            try:
 
-    answer = generate_answer(
-        question,
-        retrieved
-    )
+                # Hybrid retrieval: Vector + BM25 + RRF
+                retrieved = hybrid_retrieve(
+                    question,
+                    chunks,
+                    embeddings,
+                    bm25,
+                    top_k=5
+                )
 
-    st.markdown(answer)
+                # Generate answer using retrieved chunks
+                answer = generate_answer(
+                    question,
+                    retrieved
+                )
 
-except Exception as e:
-    st.error(f"An error occurred: {e}")
+                st.markdown(answer)
+
+                # Display retrieved sources
                 if retrieved:
 
                     with st.expander("📚 View Retrieved Sources"):
@@ -247,6 +251,7 @@ except Exception as e:
 
                             st.write(source["text"])
 
+                # Save assistant response
                 st.session_state.messages.append({
                     "role": "assistant",
                     "content": answer,
@@ -255,4 +260,5 @@ except Exception as e:
 
             except Exception as error:
 
-                st.error(f"Something went wrong: {error}")
+                st.error(f"An error occurred: {error}")
+
