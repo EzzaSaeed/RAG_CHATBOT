@@ -1,11 +1,10 @@
 
 
-import os
 import sys
+from pathlib import Path
+
 import numpy as np
 import streamlit as st
-
-from pathlib import Path
 from dotenv import load_dotenv
 
 # --------------------------------------------------
@@ -18,10 +17,10 @@ DATA_DIR = BASE_DIR / "data"
 
 sys.path.insert(0, str(SRC_DIR))
 
-load_dotenv(BASE_DIR / ".env")
-
 EMBEDDINGS_PATH = DATA_DIR / "embeddings.npy"
 
+# Load environment variables
+load_dotenv(BASE_DIR / ".env")
 
 # --------------------------------------------------
 # IMPORT MODULES
@@ -32,8 +31,6 @@ from chunker import chunk_documents
 from retriever import retrieve_chunks
 from hybrid_retriever import create_bm25_index, hybrid_retrieve
 from generator import generate_answer
-
-
 # --------------------------------------------------
 # PAGE CONFIGURATION
 # --------------------------------------------------
