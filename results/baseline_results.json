@@ -1,0 +1,347 @@
+{
+    "method": "Vector Search",
+    "average_recall_at_5": 1.0,
+    "results": [
+        {
+            "id": 1,
+            "question": "What is digital marketing?",
+            "relevant_chunk_ids": [
+                "introduction.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "introduction.md_chunk_0",
+                "traditional_vs_digital.md_chunk_0",
+                "introduction.md_chunk_1",
+                "content_marketing.md_chunk_0",
+                "traditional_vs_digital.md_chunk_2"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 2,
+            "question": "Which channels are commonly used in digital marketing?",
+            "relevant_chunk_ids": [
+                "introduction.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "traditional_vs_digital.md_chunk_0",
+                "traditional_vs_digital.md_chunk_1",
+                "introduction.md_chunk_0",
+                "traditional_vs_digital.md_chunk_2",
+                "content_marketing.md_chunk_0"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 3,
+            "question": "What is the difference between traditional and digital marketing?",
+            "relevant_chunk_ids": [
+                "traditional_vs_digital.md_chunk_0",
+                "traditional_vs_digital.md_chunk_1"
+            ],
+            "retrieved_chunk_ids": [
+                "traditional_vs_digital.md_chunk_0",
+                "traditional_vs_digital.md_chunk_2",
+                "traditional_vs_digital.md_chunk_1",
+                "introduction.md_chunk_0",
+                "content_marketing.md_chunk_0"
+            ],
+            "relevant_chunks_found": 2,
+            "total_relevant_chunks": 2,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 4,
+            "question": "What is Search Engine Optimization?",
+            "relevant_chunk_ids": [
+                "seo.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "seo.md_chunk_0",
+                "sem.md_chunk_0",
+                "seo.md_chunk_3",
+                "sem.md_chunk_2",
+                "seo.md_chunk_2"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 5,
+            "question": "What are the three main types of SEO?",
+            "relevant_chunk_ids": [
+                "seo.md_chunk_1"
+            ],
+            "retrieved_chunk_ids": [
+                "seo.md_chunk_0",
+                "seo.md_chunk_3",
+                "seo.md_chunk_1",
+                "seo.md_chunk_2",
+                "sem.md_chunk_2"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 6,
+            "question": "What are some examples of technical SEO?",
+            "relevant_chunk_ids": [
+                "seo.md_chunk_2"
+            ],
+            "retrieved_chunk_ids": [
+                "seo.md_chunk_1",
+                "seo.md_chunk_0",
+                "seo.md_chunk_2",
+                "seo.md_chunk_3",
+                "sem.md_chunk_2"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 7,
+            "question": "What is content marketing?",
+            "relevant_chunk_ids": [
+                "content_marketing.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "content_marketing.md_chunk_0",
+                "content_marketing.md_chunk_3",
+                "content_marketing.md_chunk_2",
+                "content_marketing.md_chunk_1",
+                "introduction.md_chunk_0"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 8,
+            "question": "What are the main steps in creating a content marketing strategy?",
+            "relevant_chunk_ids": [
+                "content_marketing.md_chunk_2"
+            ],
+            "retrieved_chunk_ids": [
+                "content_marketing.md_chunk_2",
+                "content_marketing.md_chunk_3",
+                "content_marketing.md_chunk_0",
+                "content_marketing.md_chunk_1",
+                "social_media.md_chunk_3"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 9,
+            "question": "What is social media marketing?",
+            "relevant_chunk_ids": [
+                "social_media.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "social_media.md_chunk_3",
+                "social_media.md_chunk_0",
+                "social_media.md_chunk_2",
+                "social_media.md_chunk_1",
+                "content_marketing.md_chunk_0"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 10,
+            "question": "What metrics are used to measure social media marketing performance?",
+            "relevant_chunk_ids": [
+                "social_media.md_chunk_2"
+            ],
+            "retrieved_chunk_ids": [
+                "social_media.md_chunk_2",
+                "traditional_vs_digital.md_chunk_1",
+                "analytics.md_chunk_2",
+                "social_media.md_chunk_3",
+                "social_media.md_chunk_1"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 11,
+            "question": "What is digital marketing analytics?",
+            "relevant_chunk_ids": [
+                "analytics.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "analytics.md_chunk_0",
+                "analytics.md_chunk_3",
+                "analytics.md_chunk_2",
+                "traditional_vs_digital.md_chunk_1",
+                "introduction.md_chunk_0"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 12,
+            "question": "Which tools are commonly used for digital marketing analytics?",
+            "relevant_chunk_ids": [
+                "analytics.md_chunk_2"
+            ],
+            "retrieved_chunk_ids": [
+                "analytics.md_chunk_2",
+                "analytics.md_chunk_0",
+                "analytics.md_chunk_3",
+                "traditional_vs_digital.md_chunk_1",
+                "introduction.md_chunk_0"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 13,
+            "question": "What is email marketing?",
+            "relevant_chunk_ids": [
+                "email_marketing.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "email_marketing.md_chunk_0",
+                "email_marketing.md_chunk_1",
+                "email_marketing.md_chunk_3",
+                "email_marketing.md_chunk_2",
+                "introduction.md_chunk_0"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 14,
+            "question": "What metrics are used to measure email marketing performance?",
+            "relevant_chunk_ids": [
+                "email_marketing.md_chunk_2"
+            ],
+            "retrieved_chunk_ids": [
+                "email_marketing.md_chunk_1",
+                "email_marketing.md_chunk_2",
+                "email_marketing.md_chunk_0",
+                "analytics.md_chunk_2",
+                "traditional_vs_digital.md_chunk_1"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 15,
+            "question": "What is Pay-Per-Click advertising?",
+            "relevant_chunk_ids": [
+                "ppc_advertising.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "ppc_advertising.md_chunk_0",
+                "sem.md_chunk_1",
+                "ppc_advertising.md_chunk_1",
+                "ppc_advertising.md_chunk_3",
+                "ppc_advertising.md_chunk_2"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 16,
+            "question": "What are common metrics used in PPC advertising?",
+            "relevant_chunk_ids": [
+                "ppc_advertising.md_chunk_2"
+            ],
+            "retrieved_chunk_ids": [
+                "ppc_advertising.md_chunk_2",
+                "ppc_advertising.md_chunk_1",
+                "ppc_advertising.md_chunk_0",
+                "ppc_advertising.md_chunk_3",
+                "sem.md_chunk_1"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 17,
+            "question": "What is Search Engine Marketing?",
+            "relevant_chunk_ids": [
+                "sem.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "sem.md_chunk_0",
+                "seo.md_chunk_0",
+                "sem.md_chunk_2",
+                "seo.md_chunk_3",
+                "content_marketing.md_chunk_3"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 18,
+            "question": "What are keywords and ad auctions in SEM?",
+            "relevant_chunk_ids": [
+                "sem.md_chunk_1"
+            ],
+            "retrieved_chunk_ids": [
+                "sem.md_chunk_1",
+                "sem.md_chunk_0",
+                "sem.md_chunk_2",
+                "sem.md_chunk_3",
+                "ppc_advertising.md_chunk_2"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 19,
+            "question": "What is affiliate marketing?",
+            "relevant_chunk_ids": [
+                "affiliate_marketing.md_chunk_0"
+            ],
+            "retrieved_chunk_ids": [
+                "affiliate_marketing.md_chunk_0",
+                "affiliate_marketing.md_chunk_3",
+                "affiliate_marketing.md_chunk_2",
+                "affiliate_marketing.md_chunk_1",
+                "sem.md_chunk_0"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        },
+        {
+            "id": 20,
+            "question": "What are the common affiliate marketing commission models?",
+            "relevant_chunk_ids": [
+                "affiliate_marketing.md_chunk_2"
+            ],
+            "retrieved_chunk_ids": [
+                "affiliate_marketing.md_chunk_0",
+                "affiliate_marketing.md_chunk_2",
+                "affiliate_marketing.md_chunk_1",
+                "affiliate_marketing.md_chunk_3",
+                "traditional_vs_digital.md_chunk_1"
+            ],
+            "relevant_chunks_found": 1,
+            "total_relevant_chunks": 1,
+            "recall_at_5": 1.0
+        }
+    ]
+}
