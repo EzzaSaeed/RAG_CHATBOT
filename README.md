@@ -178,7 +178,7 @@ See [examples.md](https://github.com/EzzaSaeed/RAG_CHATBOT/blob/main/examples.md
 
 ## Live Demo
 
-[Try the Digital Marketing RAG Assistant](https://ragchatbot-ojuub4oxkeqp8xmw5phvwx.streamlit.app/)
+https://ragchatbot-cay9fwbnv3cqperev7sc5x.streamlit.app/
 
 ## Author
 
